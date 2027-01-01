@@ -1,0 +1,8 @@
+# your own year, and anything made from it
+trips.js
+*.mp4
+design options/
+site/
+
+dist/
+.DS_Store
