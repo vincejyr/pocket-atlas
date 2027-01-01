@@ -22,7 +22,7 @@ Menu names can differ a little between phones. Timeline must have been switched 
 | Name places | Coordinates are matched to cities of 15,000 people or more (GeoNames) |
 | Check | You can fix dates, cities and how you travelled, or leave trips out |
 | Draw | D3 draws each frame on a canvas |
-| Save | WebCodecs makes a 1080×1920 MP4, frame by frame |
+| Generate | WebCodecs makes a 1080×1920 MP4, frame by frame, at about 14 MB a minute. Share it from the page or download it |
 
 Your edited trips are kept in this browser's local storage until you press "Start again". The raw file isn't kept.
 
@@ -39,7 +39,7 @@ To open the page straight into your own trips, add a `trips.js` that sets `windo
 - Distances are straight lines between cities, except train and car routes with recorded points. Treat the totals as approximate.
 - If the file doesn't say how you travelled, the page guesses and asks you to check.
 - Tested with made-up files in each format. If yours doesn't work, open an issue, but **don't attach your Timeline file**: it shows where you live.
-- Saving needs a browser with H.264 WebCodecs, such as a recent Chrome.
+- Generating the video needs a browser with H.264 WebCodecs, such as a recent Chrome.
 
 ## Credits
 Map: [Natural Earth](https://www.naturalearthdata.com/) via [world-atlas](https://github.com/topojson/world-atlas). Cities: [GeoNames](https://www.geonames.org/), CC BY 4.0. Built with [D3](https://d3js.org/) and [mp4-muxer](https://github.com/Vanilagy/mp4-muxer).
